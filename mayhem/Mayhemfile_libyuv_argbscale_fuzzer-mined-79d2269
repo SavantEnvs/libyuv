@@ -1,0 +1,8 @@
+project: savantenvs/libyuv
+target: libyuv_argbscale_fuzzer-mined-79d2269
+cmds:
+  - cmd: /mayhem/libyuv_argbscale_fuzzer
+    libfuzzer: true
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/libyuv_argbscale_fuzzer-mined-79d2269/testsuite
